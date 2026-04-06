@@ -1,0 +1,51 @@
+supplier_id,supplier_name,contact_email,city,state,lead_time_days,is_active
+1,Reddy-Sodhi,keyadeshpande@sani.org,Hyderabad,Telangana,3,True
+2,"Sahota, Rastogi and Bobal",suhani84@kunda.org,Kolkata,West Bengal,3,True
+3,"Maharaj, Toor and Sem",orindersem@bath.net,Mumbai,Maharashtra,4,True
+4,"Deshmukh, Naik and Bora",singhlakshit@saxena.com,Jaipur,Rajasthan,7,True
+5,Narula-Srivastava,jagvi15@chacko.com,Chennai,Tamil Nadu,8,True
+6,Randhawa-Naidu,borahquincy@kashyap-kamdar.org,Jaipur,Rajasthan,15,True
+7,Muni Group,wsani@mani.info,Kolkata,West Bengal,5,True
+8,Edwin-Lala,avni43@parekh.info,Bangalore,Karnataka,13,True
+9,"Oza, Pandit and Apte",girindra81@balan-dua.info,Ahmedabad,Gujarat,10,True
+10,Bawa-Vora,wriddhish57@krishnamurthy.com,Kolkata,West Bengal,11,True
+11,Bumb LLC,mugdha05@kalita.info,Surat,Gujarat,10,True
+12,Bansal and Sons,ohanda@basak.net,Delhi,Delhi,4,False
+13,Gill Ltd,hnadkarni@dhar.biz,Kolkata,West Bengal,7,True
+14,Dave-Bandi,naksh42@kota.com,Pune,Maharashtra,9,True
+15,Virk-Desai,sachdevabalveer@behl.com,Surat,Gujarat,4,True
+16,Kar-Vora,ypal@nadig.info,Jaipur,Rajasthan,5,True
+17,Thaman-Parsa,dixitbaghyawati@suri.com,Surat,Gujarat,5,True
+18,"Apte, Manne and Memon",kumeroscar@ghose-sabharwal.com,Jaipur,Rajasthan,14,True
+19,Raj Ltd,mwarrior@mangat-baral.net,Jaipur,Rajasthan,13,True
+20,"Majumdar, Bala and Deshpande",charvichatterjee@kapur-sheth.com,Mumbai,Maharashtra,5,True
+21,"Nayak, Mody and Wali",vvohra@sabharwal-karpe.com,Chennai,Tamil Nadu,15,False
+22,Sen-Nath,jatin70@gera.org,Hyderabad,Telangana,6,True
+23,Samra-Barman,chavvinayar@shukla.com,Surat,Gujarat,15,True
+24,Sethi-Mody,ekapadsura@gole.info,Chennai,Tamil Nadu,4,True
+25,Bath Ltd,odada@gandhi-anne.com,Surat,Gujarat,7,False
+26,"Bhavsar, Bhatt and Shukla",dedwin@uppal.info,Hyderabad,Telangana,14,True
+27,Kade PLC,tanveer88@gupta-kapur.biz,Surat,Gujarat,13,True
+28,"Dewan, Bains and Memon",shivani63@narula.net,Bangalore,Karnataka,3,True
+29,Balay Inc,traghavan@kibe.com,Bangalore,Karnataka,9,True
+30,"Sekhon, Dash and Ganguly",fshanker@bahl-hari.net,Chennai,Tamil Nadu,3,True
+31,Venkatesh-Agrawal,gkohli@loke-goel.com,Chennai,Tamil Nadu,13,False
+32,"Bhatti, Shankar and Mittal",lakshmipant@kamdar.com,Delhi,Delhi,5,True
+33,"Thakkar, Varughese and Andra",keyabahri@rau.info,Delhi,Delhi,7,True
+34,"Mammen, Doctor and Ramesh",manbirchoudhry@minhas-anne.com,Kolkata,West Bengal,5,True
+35,Sawhney LLC,xjha@saha.com,Delhi,Delhi,7,True
+36,"Handa, Grover and Majumdar",isastry@nigam.com,Mumbai,Maharashtra,5,True
+37,"Dayal, Gola and Kalla",ksane@mallick-doctor.com,Chennai,Tamil Nadu,6,True
+38,Ravel Group,yahvi76@sandal.info,Ahmedabad,Gujarat,9,True
+39,"Borde, Pradhan and Subramanian",nimratsur@uppal.org,Delhi,Delhi,2,False
+40,"Sagar, Wable and Jha",vaidyathomas@sarma.com,Kolkata,West Bengal,11,True
+41,"Soman, Prabhakar and Agarwal",aryarobert@bala.biz,Kolkata,West Bengal,7,False
+42,Madan-Sabharwal,farhanhari@soman-maharaj.com,Pune,Maharashtra,13,False
+43,"Kota, Varughese and Vora",ikant@kibe.com,Hyderabad,Telangana,13,True
+44,Hari Ltd,sahniyashoda@chacko.com,Kolkata,West Bengal,6,True
+45,Saha-Sarna,chatreshthakur@bhatnagar.org,Jaipur,Rajasthan,13,True
+46,Vaidya LLC,labanapte@kohli.net,Surat,Gujarat,11,True
+47,Thakkar Ltd,tsom@sagar.com,Bangalore,Karnataka,8,True
+48,Pradhan-Dhar,agastya92@rege.com,Kolkata,West Bengal,4,True
+49,Mammen-Nori,damyantibadami@solanki.com,Pune,Maharashtra,6,True
+50,Sundaram-Sehgal,ucchal72@muni-dugal.com,Surat,Gujarat,13,True

@@ -1,0 +1,21 @@
+category_id,category_name,parent_category_id
+1,Electronics,
+2,Clothing,
+3,Books,
+4,Home & Kitchen,
+5,Beauty,
+6,Sports,
+7,Mobiles,1.0
+8,Laptops,1.0
+9,TVs,1.0
+10,Men,2.0
+11,Women,2.0
+12,Kids,2.0
+13,Fiction,3.0
+14,Non-Fiction,3.0
+15,Kitchen,4.0
+16,Furniture,4.0
+17,Skincare,5.0
+18,Haircare,5.0
+19,Cricket,6.0
+20,Fitness,6.0

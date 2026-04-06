@@ -1,0 +1,1376 @@
+return_id,order_id,return_date,reason,refund_status,refund_amount
+1,70,2023-09-23,Changed Mind,Processed,579415.93
+2,73,2023-11-14,Defective,Rejected,50912.65
+3,87,2026-03-18,Not as Described,Rejected,200934.39
+4,113,2025-01-31,Size Issue,Pending,201252.07
+5,261,2026-04-04,Changed Mind,Processed,846209.42
+6,309,2025-11-16,Wrong Item,Pending,336855.47
+7,357,2024-08-16,Defective,Pending,235796.61
+8,394,2023-10-05,Defective,Processed,254680.53
+9,489,2023-12-25,Not as Described,Rejected,203145.37
+10,500,2023-11-15,Size Issue,Rejected,351770.75
+11,526,2023-09-09,Size Issue,Processed,144146.81
+12,708,2025-02-02,Size Issue,Processed,360973.3
+13,722,2025-09-10,Defective,Processed,185120.07
+14,735,2023-12-08,Wrong Item,Processed,275173.87
+15,736,2025-11-20,Not as Described,Processed,53588.97
+16,782,2024-04-02,Size Issue,Pending,568983.54
+17,890,2025-12-13,Not as Described,Pending,370729.79
+18,932,2025-05-27,Defective,Processed,215074.03
+19,958,2023-04-11,Not as Described,Pending,450735.96
+20,978,2024-04-13,Size Issue,Pending,163603.12
+21,982,2024-08-04,Wrong Item,Processed,62322.12
+22,1001,2023-12-20,Size Issue,Processed,84644.35
+23,1016,2023-09-17,Not as Described,Pending,222375.95
+24,1023,2026-02-18,Changed Mind,Processed,94801.31
+25,1033,2025-02-10,Size Issue,Rejected,101532.13
+26,1071,2023-07-11,Defective,Rejected,601491.09
+27,1136,2023-05-24,Size Issue,Rejected,265499.81
+28,1200,2023-12-15,Defective,Pending,58021.23
+29,1235,2024-07-30,Not as Described,Processed,200522.82
+30,1263,2026-03-31,Changed Mind,Rejected,68892.7
+31,1409,2024-12-06,Wrong Item,Processed,141649.81
+32,1438,2024-11-14,Wrong Item,Rejected,170537.83
+33,1467,2024-09-09,Defective,Pending,362439.06
+34,1505,2024-12-24,Changed Mind,Rejected,98348.96
+35,1550,2026-02-18,Wrong Item,Pending,28789.46
+36,1589,2025-01-31,Not as Described,Rejected,1072839.09
+37,1678,2025-09-01,Size Issue,Pending,592534.95
+38,1789,2023-09-16,Size Issue,Processed,239215.84
+39,1797,2024-01-30,Wrong Item,Rejected,776.11
+40,1895,2023-12-04,Not as Described,Processed,5562.52
+41,1983,2026-03-24,Defective,Processed,361708.19
+42,1992,2023-05-25,Defective,Pending,263136.77
+43,2014,2023-08-31,Not as Described,Processed,286873.88
+44,2068,2024-08-08,Defective,Processed,213679.23
+45,2096,2025-09-24,Size Issue,Processed,211068.31
+46,2102,2026-01-05,Size Issue,Pending,453741.5
+47,2114,2025-07-27,Defective,Rejected,221823.9
+48,2130,2026-04-03,Wrong Item,Processed,621412.68
+49,2158,2026-01-27,Changed Mind,Rejected,153188.87
+50,2211,2023-06-08,Wrong Item,Processed,773265.98
+51,2274,2024-01-13,Size Issue,Pending,224072.31
+52,2286,2025-07-12,Wrong Item,Pending,298532.12
+53,2295,2026-02-13,Changed Mind,Pending,686905.84
+54,2314,2025-12-30,Changed Mind,Pending,3877.36
+55,2339,2025-08-28,Defective,Rejected,255598.48
+56,2401,2024-05-05,Defective,Processed,377374.62
+57,2408,2023-08-14,Defective,Rejected,180962.81
+58,2449,2025-06-01,Wrong Item,Rejected,12042.74
+59,2465,2025-07-28,Wrong Item,Rejected,556318.73
+60,2467,2024-04-11,Changed Mind,Pending,188012.36
+61,2480,2025-04-14,Not as Described,Pending,192637.35
+62,2496,2023-08-03,Not as Described,Processed,248474.53
+63,2545,2024-06-04,Defective,Rejected,26081.43
+64,2572,2024-02-29,Defective,Pending,283791.46
+65,2587,2025-05-10,Size Issue,Pending,289868.55
+66,2628,2026-04-10,Size Issue,Pending,179519.43
+67,2632,2024-11-26,Changed Mind,Processed,205618.35
+68,2687,2025-03-15,Changed Mind,Pending,121496.64
+69,2700,2023-10-11,Changed Mind,Pending,374627.34
+70,2709,2024-02-02,Wrong Item,Processed,73809.0
+71,2710,2024-12-19,Wrong Item,Pending,533830.54
+72,2723,2024-10-03,Size Issue,Rejected,8476.02
+73,2780,2023-11-16,Defective,Pending,277446.39
+74,2791,2024-08-17,Size Issue,Processed,223908.88
+75,2861,2024-07-01,Wrong Item,Rejected,351216.47
+76,2936,2025-01-25,Wrong Item,Rejected,171905.57
+77,2963,2023-06-24,Changed Mind,Rejected,227055.92
+78,3013,2023-10-26,Changed Mind,Pending,406712.51
+79,3034,2026-01-26,Size Issue,Processed,137333.35
+80,3046,2024-04-06,Wrong Item,Rejected,272610.41
+81,3100,2025-02-05,Defective,Processed,93540.72
+82,3115,2025-08-18,Defective,Pending,6575.56
+83,3149,2025-10-05,Changed Mind,Rejected,462059.75
+84,3151,2026-01-05,Wrong Item,Processed,299130.3
+85,3170,2025-12-13,Size Issue,Pending,505948.41
+86,3172,2024-03-28,Wrong Item,Pending,260119.2
+87,3203,2026-01-20,Defective,Rejected,454737.35
+88,3205,2023-06-13,Size Issue,Processed,582770.89
+89,3210,2025-09-06,Size Issue,Rejected,309226.46
+90,3214,2023-09-09,Changed Mind,Processed,228320.62
+91,3230,2025-12-15,Defective,Processed,100175.42
+92,3303,2024-07-19,Defective,Pending,156101.24
+93,3312,2024-09-16,Size Issue,Rejected,339815.77
+94,3366,2023-11-28,Changed Mind,Rejected,208123.97
+95,3387,2025-05-27,Changed Mind,Processed,209275.49
+96,3424,2024-10-09,Wrong Item,Processed,161084.98
+97,3474,2023-05-12,Defective,Pending,333973.9
+98,3483,2026-04-07,Wrong Item,Processed,316644.39
+99,3489,2024-11-11,Size Issue,Rejected,318277.75
+100,3529,2024-08-20,Wrong Item,Processed,91404.75
+101,3581,2024-05-08,Size Issue,Rejected,604217.57
+102,3638,2025-12-09,Defective,Processed,12134.09
+103,3669,2025-08-10,Not as Described,Pending,122895.89
+104,3671,2023-06-04,Size Issue,Rejected,253029.37
+105,3740,2024-02-06,Wrong Item,Pending,278936.59
+106,3830,2024-12-04,Not as Described,Processed,67470.6
+107,3840,2024-02-29,Size Issue,Processed,77560.98
+108,3848,2024-07-04,Defective,Processed,674156.13
+109,3868,2026-04-10,Changed Mind,Rejected,134057.92
+110,3872,2025-06-02,Changed Mind,Rejected,169843.93
+111,3895,2026-03-26,Not as Described,Processed,548020.44
+112,3933,2023-12-25,Wrong Item,Rejected,141469.43
+113,3991,2023-09-22,Defective,Pending,144722.47
+114,4046,2024-11-06,Defective,Processed,469339.6
+115,4087,2024-03-13,Wrong Item,Rejected,110484.68
+116,4118,2023-07-26,Size Issue,Processed,59578.65
+117,4124,2024-11-21,Defective,Processed,380400.35
+118,4140,2025-02-12,Not as Described,Processed,169201.5
+119,4165,2024-07-19,Changed Mind,Rejected,370341.46
+120,4181,2025-10-20,Not as Described,Processed,147840.85
+121,4377,2023-11-02,Wrong Item,Processed,399795.93
+122,4390,2024-11-29,Size Issue,Rejected,463368.24
+123,4441,2024-04-16,Wrong Item,Pending,445055.82
+124,4460,2025-06-20,Size Issue,Rejected,986933.89
+125,4488,2025-11-08,Size Issue,Processed,287861.63
+126,4534,2024-07-22,Size Issue,Rejected,871159.29
+127,4574,2024-06-17,Changed Mind,Processed,266117.25
+128,4612,2023-09-30,Defective,Processed,46756.01
+129,4714,2024-08-21,Not as Described,Processed,329096.18
+130,4739,2023-06-02,Defective,Pending,135750.3
+131,4774,2023-05-01,Defective,Pending,716594.4
+132,4816,2024-09-01,Defective,Rejected,434386.91
+133,4863,2024-01-15,Not as Described,Processed,136089.18
+134,4872,2024-10-04,Changed Mind,Processed,271379.65
+135,4879,2024-06-08,Defective,Processed,166092.84
+136,5056,2025-06-07,Changed Mind,Processed,150438.58
+137,5150,2023-09-16,Defective,Pending,496468.54
+138,5249,2025-10-28,Changed Mind,Pending,261557.49
+139,5308,2025-10-17,Size Issue,Processed,138353.19
+140,5312,2024-10-09,Defective,Processed,184925.72
+141,5337,2024-01-22,Size Issue,Processed,98376.93
+142,5344,2026-04-02,Not as Described,Rejected,290089.87
+143,5347,2023-10-03,Changed Mind,Rejected,229690.19
+144,5395,2025-05-22,Size Issue,Pending,724954.26
+145,5431,2023-09-15,Defective,Rejected,672793.29
+146,5440,2024-10-25,Not as Described,Processed,667255.67
+147,5500,2025-03-21,Size Issue,Rejected,646767.51
+148,5530,2026-03-13,Defective,Rejected,804880.08
+149,5579,2026-02-04,Changed Mind,Rejected,396094.03
+150,5599,2024-03-16,Not as Described,Pending,97543.83
+151,5657,2025-09-20,Not as Described,Pending,139897.5
+152,5733,2026-03-18,Not as Described,Rejected,290935.62
+153,5759,2023-10-27,Defective,Pending,176054.7
+154,5763,2024-11-29,Defective,Pending,228509.02
+155,5843,2025-12-19,Not as Described,Pending,449277.2
+156,5882,2023-11-04,Defective,Pending,432051.61
+157,5943,2023-06-22,Wrong Item,Processed,322481.68
+158,5969,2025-03-12,Defective,Processed,70511.17
+159,5987,2024-01-14,Not as Described,Pending,285586.83
+160,6135,2025-09-28,Wrong Item,Processed,494781.55
+161,6149,2026-04-05,Size Issue,Pending,154693.55
+162,6156,2024-01-22,Defective,Processed,349252.09
+163,6169,2023-10-24,Changed Mind,Processed,117990.4
+164,6170,2025-03-24,Changed Mind,Rejected,492134.88
+165,6181,2023-11-14,Changed Mind,Pending,107711.11
+166,6185,2024-02-01,Wrong Item,Pending,692784.1
+167,6214,2025-10-17,Defective,Pending,480864.48
+168,6251,2025-03-21,Size Issue,Processed,42385.65
+169,6374,2025-05-05,Wrong Item,Processed,3486.18
+170,6394,2024-05-26,Wrong Item,Pending,572801.36
+171,6427,2024-07-01,Size Issue,Pending,111913.97
+172,6434,2024-06-02,Defective,Processed,401835.02
+173,6465,2023-08-28,Not as Described,Processed,99074.65
+174,6467,2024-05-11,Defective,Rejected,13295.8
+175,6497,2025-08-03,Defective,Pending,178772.41
+176,6547,2023-11-26,Wrong Item,Rejected,224828.45
+177,6606,2023-11-02,Not as Described,Processed,2256.34
+178,6628,2024-11-18,Size Issue,Rejected,464763.22
+179,6704,2024-09-18,Wrong Item,Processed,488956.34
+180,6709,2026-04-13,Not as Described,Pending,129870.18
+181,6719,2025-01-07,Changed Mind,Pending,600427.39
+182,6763,2023-06-05,Wrong Item,Rejected,72950.73
+183,6789,2024-12-05,Defective,Processed,96679.79
+184,6839,2024-07-30,Size Issue,Pending,5292.8
+185,6851,2025-07-06,Size Issue,Processed,395244.55
+186,6944,2025-03-19,Not as Described,Rejected,186150.09
+187,7010,2023-11-24,Changed Mind,Processed,276701.37
+188,7161,2025-08-31,Changed Mind,Pending,335469.79
+189,7184,2023-09-08,Not as Described,Processed,405230.48
+190,7210,2025-01-20,Wrong Item,Pending,284831.79
+191,7216,2025-05-04,Wrong Item,Processed,110678.31
+192,7237,2025-09-14,Size Issue,Pending,708460.28
+193,7331,2024-08-25,Wrong Item,Processed,381330.37
+194,7389,2025-09-12,Defective,Processed,268750.54
+195,7392,2023-05-24,Wrong Item,Processed,512822.23
+196,7409,2026-04-04,Wrong Item,Rejected,91358.72
+197,7458,2025-11-27,Not as Described,Pending,644406.9
+198,7476,2024-02-04,Not as Described,Pending,17787.05
+199,7602,2023-10-24,Defective,Processed,204627.37
+200,7603,2024-05-12,Wrong Item,Pending,77259.9
+201,7633,2024-01-12,Wrong Item,Processed,534571.96
+202,7650,2026-01-09,Wrong Item,Pending,418383.74
+203,7685,2025-07-14,Not as Described,Rejected,336320.36
+204,7745,2025-12-06,Defective,Processed,10888.16
+205,7748,2025-10-10,Not as Described,Rejected,200378.12
+206,7761,2024-10-04,Not as Described,Processed,177352.7
+207,7772,2024-09-22,Defective,Pending,202720.76
+208,7814,2025-06-11,Defective,Processed,144440.67
+209,7829,2024-07-25,Not as Described,Processed,3345.8
+210,8004,2025-11-19,Not as Described,Rejected,767877.54
+211,8036,2025-07-10,Not as Described,Pending,341262.45
+212,8048,2026-02-12,Defective,Processed,143124.61
+213,8060,2023-11-04,Wrong Item,Rejected,87665.94
+214,8065,2025-04-01,Not as Described,Processed,114724.5
+215,8124,2024-07-10,Defective,Pending,223691.68
+216,8161,2023-07-04,Changed Mind,Processed,49735.59
+217,8289,2023-06-05,Wrong Item,Pending,383288.73
+218,8361,2023-10-08,Changed Mind,Pending,2116.28
+219,8378,2023-06-20,Defective,Processed,536181.88
+220,8532,2024-10-16,Changed Mind,Processed,296512.68
+221,8535,2025-09-14,Defective,Pending,98082.85
+222,8576,2024-11-14,Wrong Item,Rejected,55924.45
+223,8626,2024-12-21,Defective,Processed,52531.71
+224,8647,2025-10-31,Defective,Rejected,210582.0
+225,8751,2023-07-13,Not as Described,Processed,448902.18
+226,8753,2023-05-29,Not as Described,Pending,130138.53
+227,8775,2023-12-30,Not as Described,Pending,200507.83
+228,8810,2025-01-25,Changed Mind,Rejected,272947.54
+229,8817,2025-12-26,Size Issue,Processed,417249.21
+230,8902,2023-06-26,Not as Described,Pending,325926.12
+231,8935,2024-08-31,Wrong Item,Processed,80013.96
+232,8974,2026-03-28,Defective,Processed,165782.68
+233,9037,2024-11-26,Changed Mind,Rejected,552754.98
+234,9072,2024-02-17,Defective,Rejected,283059.08
+235,9073,2024-04-26,Size Issue,Processed,63030.37
+236,9083,2026-03-19,Not as Described,Pending,397205.33
+237,9138,2025-04-10,Changed Mind,Pending,785695.83
+238,9142,2024-12-19,Changed Mind,Pending,98874.6
+239,9214,2025-12-11,Not as Described,Pending,414355.68
+240,9263,2026-03-02,Defective,Rejected,190887.38
+241,9279,2026-01-24,Size Issue,Rejected,250068.63
+242,9287,2025-04-11,Size Issue,Processed,234045.64
+243,9343,2023-08-25,Changed Mind,Rejected,207382.54
+244,9347,2025-04-10,Not as Described,Processed,173447.82
+245,9376,2024-06-30,Defective,Pending,220288.12
+246,9409,2023-04-16,Not as Described,Rejected,402262.11
+247,9448,2023-05-23,Wrong Item,Processed,73257.39
+248,9452,2025-04-24,Changed Mind,Processed,90468.71
+249,9526,2025-11-06,Changed Mind,Rejected,110173.1
+250,9549,2025-10-13,Not as Described,Processed,226528.22
+251,9573,2025-05-11,Wrong Item,Pending,567378.94
+252,9589,2023-08-29,Defective,Rejected,255922.91
+253,9613,2025-04-07,Changed Mind,Pending,85714.46
+254,9615,2026-01-04,Defective,Pending,350706.73
+255,9672,2024-03-15,Wrong Item,Pending,104118.63
+256,9712,2025-09-29,Changed Mind,Pending,230098.82
+257,9782,2024-12-06,Changed Mind,Rejected,268057.29
+258,9927,2023-05-26,Changed Mind,Rejected,583207.76
+259,9960,2023-05-15,Wrong Item,Pending,215698.9
+260,10014,2023-12-16,Defective,Rejected,76487.9
+261,10033,2026-03-20,Wrong Item,Pending,174981.49
+262,10074,2024-08-29,Not as Described,Rejected,99065.42
+263,10222,2024-09-25,Changed Mind,Rejected,279430.25
+264,10305,2025-05-03,Changed Mind,Processed,171408.46
+265,10324,2026-02-06,Changed Mind,Rejected,250794.05
+266,10328,2026-02-21,Changed Mind,Rejected,341936.4
+267,10368,2023-07-07,Size Issue,Pending,265535.39
+268,10389,2024-07-25,Wrong Item,Rejected,152856.28
+269,10391,2023-06-13,Size Issue,Rejected,205977.99
+270,10468,2024-05-12,Defective,Pending,176449.3
+271,10491,2025-12-28,Wrong Item,Pending,223543.62
+272,10522,2025-01-31,Defective,Processed,386438.46
+273,10532,2023-05-07,Size Issue,Pending,174815.41
+274,10588,2025-10-12,Size Issue,Processed,99597.97
+275,10605,2025-06-04,Changed Mind,Rejected,559546.42
+276,10606,2024-05-25,Wrong Item,Rejected,145857.45
+277,10637,2025-04-15,Wrong Item,Processed,81342.89
+278,10682,2024-06-15,Size Issue,Processed,315781.6
+279,10730,2026-02-27,Wrong Item,Processed,187381.26
+280,10732,2024-11-01,Defective,Processed,252088.8
+281,10737,2023-10-14,Not as Described,Pending,26702.18
+282,10770,2023-08-18,Size Issue,Processed,303906.72
+283,10801,2026-03-11,Not as Described,Rejected,174180.85
+284,10812,2024-03-17,Wrong Item,Processed,98176.49
+285,10856,2025-01-30,Not as Described,Rejected,164612.43
+286,10878,2025-01-16,Wrong Item,Pending,84788.07
+287,10900,2023-11-10,Size Issue,Pending,470436.85
+288,10981,2023-06-13,Not as Described,Rejected,49039.18
+289,11197,2026-04-14,Wrong Item,Pending,165536.04
+290,11210,2024-10-17,Changed Mind,Pending,332741.94
+291,11255,2024-09-13,Wrong Item,Pending,265126.2
+292,11302,2026-02-02,Not as Described,Processed,586144.28
+293,11385,2024-01-09,Changed Mind,Processed,200819.83
+294,11405,2023-09-11,Changed Mind,Pending,4753.66
+295,11438,2026-04-03,Not as Described,Rejected,440450.24
+296,11443,2025-02-13,Not as Described,Processed,504879.51
+297,11486,2023-12-02,Not as Described,Rejected,835453.64
+298,11507,2026-02-22,Defective,Rejected,744953.32
+299,11517,2026-02-02,Wrong Item,Processed,48848.78
+300,11518,2023-04-20,Changed Mind,Pending,521874.73
+301,11623,2024-12-04,Wrong Item,Pending,347080.7
+302,11756,2023-05-31,Wrong Item,Rejected,76082.43
+303,11780,2025-01-10,Defective,Rejected,17876.19
+304,11852,2025-03-16,Wrong Item,Pending,450783.64
+305,11853,2024-10-24,Defective,Processed,123053.07
+306,11864,2024-01-08,Not as Described,Pending,1189696.27
+307,11965,2025-12-20,Changed Mind,Processed,52755.46
+308,11983,2025-09-23,Not as Described,Pending,241850.8
+309,11986,2024-07-22,Not as Described,Pending,150640.1
+310,11997,2026-01-19,Defective,Pending,141762.03
+311,12088,2026-03-13,Not as Described,Rejected,110765.09
+312,12089,2024-07-19,Defective,Pending,248936.36
+313,12098,2024-12-09,Not as Described,Pending,318482.43
+314,12158,2024-07-20,Changed Mind,Processed,441997.71
+315,12161,2024-07-22,Defective,Pending,202433.88
+316,12201,2023-07-10,Wrong Item,Rejected,166400.02
+317,12213,2024-08-21,Changed Mind,Processed,158817.34
+318,12255,2023-11-29,Wrong Item,Rejected,12359.6
+319,12270,2024-10-08,Changed Mind,Rejected,134463.69
+320,12275,2025-11-04,Not as Described,Processed,341766.31
+321,12320,2024-11-30,Changed Mind,Processed,96312.95
+322,12354,2024-01-11,Wrong Item,Pending,1181.75
+323,12404,2023-07-03,Not as Described,Rejected,189358.61
+324,12408,2025-08-07,Not as Described,Rejected,257807.84
+325,12411,2025-11-16,Not as Described,Pending,492360.84
+326,12430,2025-10-26,Defective,Processed,758700.03
+327,12433,2024-11-27,Defective,Rejected,507963.99
+328,12434,2025-06-02,Wrong Item,Processed,504286.81
+329,12495,2025-09-07,Size Issue,Rejected,1078322.11
+330,12525,2025-02-23,Defective,Rejected,162260.58
+331,12531,2025-01-28,Wrong Item,Processed,428369.31
+332,12550,2024-05-09,Defective,Rejected,311389.88
+333,12658,2025-11-20,Changed Mind,Pending,144916.95
+334,12666,2025-12-17,Wrong Item,Processed,111433.83
+335,12681,2025-02-23,Defective,Pending,114091.17
+336,12682,2024-05-15,Changed Mind,Processed,211447.42
+337,12694,2024-12-08,Defective,Pending,420228.37
+338,12712,2024-12-03,Defective,Processed,8087.2
+339,12741,2024-03-13,Size Issue,Rejected,267330.93
+340,12743,2026-03-13,Wrong Item,Pending,647954.0
+341,12769,2025-03-05,Changed Mind,Processed,64464.95
+342,12800,2024-06-15,Wrong Item,Rejected,693101.17
+343,12824,2024-07-08,Not as Described,Rejected,444670.54
+344,12840,2024-07-20,Not as Described,Pending,555966.87
+345,12872,2026-01-28,Wrong Item,Processed,263547.68
+346,12918,2025-07-02,Not as Described,Pending,251628.5
+347,12921,2024-04-30,Changed Mind,Pending,785579.14
+348,12956,2024-06-01,Wrong Item,Rejected,287099.98
+349,12982,2025-10-12,Defective,Rejected,80822.56
+350,12995,2025-07-26,Size Issue,Rejected,259305.54
+351,13033,2026-02-10,Changed Mind,Pending,332631.6
+352,13070,2024-04-03,Changed Mind,Pending,266059.33
+353,13172,2026-04-09,Changed Mind,Processed,311851.45
+354,13222,2024-09-16,Size Issue,Processed,307794.18
+355,13258,2025-08-15,Size Issue,Pending,892420.68
+356,13272,2023-05-15,Not as Described,Rejected,64129.86
+357,13413,2025-12-15,Size Issue,Rejected,55775.09
+358,13431,2024-05-13,Defective,Rejected,775886.11
+359,13441,2026-03-02,Not as Described,Processed,64435.03
+360,13449,2024-10-22,Changed Mind,Processed,110970.08
+361,13463,2024-04-06,Defective,Pending,246852.55
+362,13584,2024-04-30,Defective,Pending,246386.45
+363,13587,2026-01-23,Wrong Item,Processed,426541.48
+364,13664,2025-09-14,Not as Described,Pending,230557.7
+365,13711,2025-09-01,Wrong Item,Rejected,537104.94
+366,13814,2023-08-20,Size Issue,Rejected,199359.48
+367,13898,2024-04-23,Not as Described,Processed,554889.78
+368,13941,2025-06-25,Changed Mind,Rejected,677234.88
+369,13943,2024-06-06,Changed Mind,Pending,251216.66
+370,13996,2025-09-28,Size Issue,Processed,469835.2
+371,14003,2025-12-24,Defective,Pending,191330.96
+372,14107,2025-09-07,Defective,Pending,318833.08
+373,14130,2024-11-14,Not as Described,Processed,883331.83
+374,14141,2023-05-23,Defective,Rejected,264679.87
+375,14146,2025-12-05,Wrong Item,Processed,71920.16
+376,14150,2024-08-27,Defective,Processed,436015.26
+377,14191,2024-06-25,Not as Described,Processed,28311.81
+378,14213,2025-09-06,Defective,Rejected,222855.82
+379,14220,2024-11-12,Changed Mind,Processed,18925.97
+380,14310,2024-03-01,Defective,Rejected,235663.4
+381,14342,2024-06-09,Wrong Item,Processed,411901.91
+382,14372,2023-05-20,Size Issue,Pending,3367.29
+383,14374,2025-02-18,Changed Mind,Processed,85096.44
+384,14396,2024-01-04,Changed Mind,Pending,237426.45
+385,14427,2023-09-14,Size Issue,Rejected,305064.9
+386,14469,2023-09-19,Wrong Item,Processed,15785.42
+387,14505,2023-11-30,Defective,Processed,545438.87
+388,14515,2024-04-09,Changed Mind,Processed,294805.02
+389,14602,2025-05-08,Wrong Item,Pending,915753.49
+390,14639,2024-02-19,Size Issue,Pending,385198.36
+391,14682,2024-04-03,Changed Mind,Processed,650047.59
+392,14714,2025-05-29,Wrong Item,Rejected,562608.97
+393,14717,2024-04-23,Wrong Item,Pending,207536.23
+394,14732,2025-03-23,Not as Described,Processed,480074.95
+395,14756,2026-01-31,Changed Mind,Processed,542337.15
+396,14757,2025-10-24,Size Issue,Processed,529264.81
+397,14771,2025-03-23,Changed Mind,Rejected,224363.19
+398,14838,2024-03-17,Wrong Item,Processed,264541.35
+399,14869,2025-06-12,Not as Described,Pending,820332.09
+400,14876,2024-08-01,Defective,Rejected,5565.55
+401,14892,2024-11-21,Defective,Pending,344892.75
+402,14940,2023-07-31,Size Issue,Pending,12198.9
+403,14982,2025-09-28,Not as Described,Rejected,213914.21
+404,14994,2024-01-12,Defective,Rejected,91444.97
+405,14995,2023-05-08,Size Issue,Processed,18782.95
+406,15015,2024-10-23,Size Issue,Processed,625656.3
+407,15028,2024-12-15,Changed Mind,Rejected,332782.55
+408,15088,2023-08-20,Changed Mind,Processed,513183.88
+409,15097,2023-05-05,Size Issue,Pending,73519.96
+410,15236,2023-05-21,Wrong Item,Pending,3656.46
+411,15261,2024-09-11,Size Issue,Processed,155475.37
+412,15268,2025-10-18,Not as Described,Processed,151201.13
+413,15271,2025-10-11,Defective,Processed,229713.12
+414,15308,2024-07-21,Not as Described,Processed,147154.28
+415,15419,2026-03-19,Not as Described,Rejected,354359.63
+416,15462,2024-11-18,Not as Described,Pending,431437.03
+417,15470,2025-02-02,Changed Mind,Rejected,110627.08
+418,15476,2025-07-29,Changed Mind,Processed,586337.11
+419,15478,2025-05-12,Not as Described,Processed,114470.65
+420,15479,2025-09-17,Size Issue,Pending,283192.62
+421,15596,2025-02-21,Not as Described,Pending,335759.02
+422,15695,2025-03-09,Size Issue,Rejected,771.51
+423,15757,2025-11-18,Size Issue,Processed,194416.89
+424,15842,2024-02-01,Wrong Item,Rejected,194865.6
+425,15846,2025-02-10,Defective,Pending,747621.16
+426,15855,2024-03-09,Wrong Item,Processed,64740.93
+427,15865,2025-09-09,Not as Described,Processed,175928.97
+428,15881,2026-03-15,Not as Described,Pending,216923.15
+429,15932,2026-01-06,Changed Mind,Processed,438392.17
+430,15947,2025-11-19,Defective,Processed,1096730.26
+431,15957,2025-04-25,Wrong Item,Rejected,286243.04
+432,15971,2025-01-02,Wrong Item,Rejected,101348.02
+433,15993,2024-06-08,Defective,Pending,204452.59
+434,16019,2023-05-16,Size Issue,Pending,386533.03
+435,16037,2024-06-14,Not as Described,Pending,327464.6
+436,16101,2025-03-22,Wrong Item,Rejected,602140.23
+437,16106,2024-02-28,Not as Described,Processed,198634.5
+438,16113,2023-06-16,Not as Described,Processed,115631.34
+439,16148,2023-08-30,Not as Described,Processed,529353.82
+440,16174,2026-03-13,Defective,Processed,304358.78
+441,16194,2025-09-26,Wrong Item,Processed,418690.25
+442,16216,2025-08-25,Not as Described,Processed,97932.46
+443,16241,2023-08-15,Changed Mind,Rejected,4326.45
+444,16263,2026-03-03,Changed Mind,Pending,362216.4
+445,16300,2023-04-19,Wrong Item,Pending,228070.07
+446,16419,2024-10-25,Changed Mind,Pending,221392.5
+447,16434,2023-04-20,Defective,Pending,174347.05
+448,16458,2024-02-29,Changed Mind,Processed,175555.3
+449,16474,2024-04-26,Size Issue,Rejected,350644.25
+450,16519,2025-12-12,Changed Mind,Processed,129422.43
+451,16538,2025-01-16,Defective,Rejected,218978.46
+452,16552,2025-04-19,Defective,Rejected,166663.54
+453,16566,2025-04-23,Defective,Processed,335772.61
+454,16631,2023-12-25,Wrong Item,Processed,429594.24
+455,16639,2023-07-10,Wrong Item,Rejected,359597.71
+456,16644,2023-08-17,Defective,Rejected,79211.0
+457,16659,2024-12-18,Changed Mind,Pending,111673.67
+458,16662,2026-01-28,Defective,Pending,126089.89
+459,16707,2025-02-11,Not as Described,Processed,474925.24
+460,16732,2023-06-09,Changed Mind,Processed,324230.05
+461,16755,2025-01-03,Defective,Pending,191869.95
+462,16766,2025-12-26,Defective,Rejected,126939.09
+463,16788,2025-09-22,Changed Mind,Rejected,9686.95
+464,16814,2023-11-24,Changed Mind,Pending,21074.75
+465,16837,2025-09-03,Changed Mind,Processed,33174.84
+466,16869,2024-06-18,Changed Mind,Pending,487217.62
+467,16873,2024-01-30,Size Issue,Pending,433447.44
+468,16920,2025-02-13,Defective,Rejected,517335.6
+469,16933,2024-10-16,Wrong Item,Pending,101982.13
+470,17012,2026-04-02,Changed Mind,Processed,261641.17
+471,17090,2023-09-05,Changed Mind,Processed,238843.83
+472,17114,2023-07-10,Defective,Rejected,302056.31
+473,17151,2024-10-22,Defective,Rejected,215990.53
+474,17170,2025-10-03,Defective,Rejected,3937.33
+475,17224,2025-07-05,Defective,Pending,107470.98
+476,17286,2024-02-09,Size Issue,Rejected,158529.61
+477,17328,2025-02-04,Changed Mind,Rejected,413005.87
+478,17404,2025-03-10,Not as Described,Pending,598525.83
+479,17442,2025-05-08,Not as Described,Pending,505680.93
+480,17509,2023-06-08,Wrong Item,Pending,216479.79
+481,17520,2025-04-08,Wrong Item,Rejected,170324.63
+482,17563,2025-09-28,Size Issue,Processed,743140.65
+483,17595,2023-12-02,Defective,Rejected,434702.23
+484,17609,2024-08-29,Size Issue,Pending,136952.56
+485,17655,2023-05-16,Wrong Item,Rejected,160648.78
+486,17751,2025-06-29,Changed Mind,Processed,742438.15
+487,17853,2023-10-01,Size Issue,Rejected,28436.32
+488,17977,2024-08-13,Size Issue,Pending,621760.01
+489,17985,2025-06-20,Wrong Item,Pending,396597.12
+490,18090,2024-03-24,Size Issue,Pending,634022.95
+491,18104,2025-11-22,Changed Mind,Pending,538252.68
+492,18107,2026-02-02,Changed Mind,Rejected,424870.71
+493,18110,2023-04-13,Not as Described,Processed,37606.87
+494,18142,2025-11-18,Wrong Item,Pending,84403.32
+495,18181,2023-06-04,Size Issue,Processed,56635.59
+496,18308,2023-10-14,Changed Mind,Pending,96002.36
+497,18322,2024-05-21,Size Issue,Rejected,819020.85
+498,18390,2023-04-28,Changed Mind,Rejected,85463.78
+499,18414,2025-02-04,Changed Mind,Processed,227879.83
+500,18422,2025-03-22,Changed Mind,Rejected,111461.13
+501,18508,2023-11-24,Not as Described,Rejected,537815.33
+502,18511,2025-11-09,Changed Mind,Pending,11798.14
+503,18547,2023-11-19,Wrong Item,Rejected,277693.27
+504,18559,2025-10-08,Wrong Item,Pending,262161.57
+505,18574,2024-04-13,Not as Described,Processed,287503.18
+506,18660,2024-02-17,Size Issue,Pending,264895.71
+507,18695,2024-04-29,Wrong Item,Processed,244262.6
+508,18697,2023-08-27,Defective,Processed,382543.53
+509,18734,2026-04-13,Not as Described,Processed,30248.02
+510,18784,2024-02-14,Changed Mind,Pending,236985.67
+511,18803,2025-01-04,Size Issue,Rejected,370291.33
+512,18916,2024-04-01,Changed Mind,Rejected,69207.83
+513,18941,2026-01-09,Not as Described,Processed,654463.01
+514,18973,2023-04-19,Size Issue,Rejected,64182.21
+515,18978,2025-09-12,Wrong Item,Processed,545924.49
+516,19003,2026-04-05,Size Issue,Pending,237630.23
+517,19060,2023-10-31,Not as Described,Processed,252364.05
+518,19084,2025-02-13,Not as Described,Processed,358051.62
+519,19145,2025-11-05,Size Issue,Rejected,346296.16
+520,19154,2023-07-06,Wrong Item,Pending,211573.25
+521,19196,2023-08-14,Wrong Item,Rejected,172647.01
+522,19206,2023-10-19,Defective,Pending,822540.85
+523,19234,2024-03-05,Not as Described,Processed,293917.37
+524,19254,2025-03-21,Not as Described,Rejected,196455.07
+525,19269,2023-10-29,Not as Described,Pending,97166.22
+526,19274,2024-04-27,Size Issue,Processed,345245.57
+527,19309,2025-05-04,Wrong Item,Rejected,142898.23
+528,19394,2025-01-10,Changed Mind,Processed,439956.32
+529,19416,2025-03-04,Size Issue,Rejected,374481.55
+530,19550,2025-11-02,Defective,Pending,146123.0
+531,19619,2024-07-08,Changed Mind,Rejected,243364.21
+532,19623,2024-12-07,Not as Described,Processed,47035.89
+533,19649,2026-02-08,Not as Described,Processed,68953.1
+534,19676,2026-01-18,Wrong Item,Pending,86965.41
+535,19710,2023-08-29,Not as Described,Pending,58489.74
+536,19720,2026-02-12,Size Issue,Pending,42791.74
+537,19730,2024-06-02,Not as Described,Pending,275261.22
+538,19739,2024-01-22,Changed Mind,Pending,758603.98
+539,19759,2026-02-23,Not as Described,Pending,273328.0
+540,19870,2025-11-07,Wrong Item,Processed,3172.07
+541,19884,2024-10-12,Defective,Rejected,78040.59
+542,19942,2025-12-26,Wrong Item,Rejected,537250.08
+543,19955,2024-05-04,Changed Mind,Processed,213460.26
+544,19957,2024-08-27,Size Issue,Pending,394743.05
+545,19971,2024-01-08,Changed Mind,Rejected,317859.82
+546,19981,2026-01-21,Wrong Item,Rejected,153190.68
+547,20072,2025-11-16,Not as Described,Pending,134107.96
+548,20079,2025-03-15,Size Issue,Rejected,30947.3
+549,20089,2024-03-18,Defective,Rejected,143833.0
+550,20193,2024-01-01,Defective,Processed,105780.9
+551,20237,2023-07-09,Changed Mind,Rejected,13979.02
+552,20275,2023-07-19,Not as Described,Pending,812718.64
+553,20297,2025-08-12,Not as Described,Processed,434075.45
+554,20325,2023-09-15,Changed Mind,Pending,357836.12
+555,20334,2023-08-24,Not as Described,Pending,282876.65
+556,20382,2024-02-24,Wrong Item,Processed,243236.72
+557,20452,2024-09-11,Size Issue,Pending,42665.06
+558,20567,2023-12-16,Changed Mind,Rejected,85518.35
+559,20577,2026-02-24,Changed Mind,Rejected,191148.9
+560,20602,2023-10-04,Not as Described,Pending,140759.25
+561,20621,2025-07-25,Wrong Item,Processed,358366.32
+562,20623,2023-08-09,Not as Described,Pending,876730.86
+563,20706,2026-04-03,Not as Described,Processed,23532.94
+564,20755,2025-09-14,Wrong Item,Processed,51148.49
+565,20796,2023-12-27,Defective,Processed,504103.08
+566,20870,2024-08-23,Wrong Item,Pending,302928.85
+567,20929,2026-03-07,Defective,Rejected,221667.09
+568,20937,2024-07-23,Defective,Processed,76986.24
+569,20951,2023-05-25,Size Issue,Rejected,658898.32
+570,20998,2023-08-28,Wrong Item,Pending,200065.51
+571,21005,2024-01-11,Not as Described,Processed,226552.35
+572,21016,2023-06-23,Not as Described,Pending,138723.84
+573,21036,2024-03-17,Not as Described,Rejected,2290.81
+574,21052,2026-03-09,Wrong Item,Rejected,493136.31
+575,21098,2025-08-03,Not as Described,Rejected,332985.84
+576,21120,2025-06-05,Defective,Pending,162578.98
+577,21124,2024-02-20,Wrong Item,Rejected,640627.24
+578,21134,2025-11-21,Wrong Item,Pending,428514.03
+579,21155,2025-10-13,Size Issue,Rejected,303107.34
+580,21161,2023-08-19,Size Issue,Rejected,681921.4
+581,21195,2024-05-09,Changed Mind,Pending,88751.21
+582,21205,2025-08-19,Size Issue,Processed,89777.12
+583,21240,2025-10-23,Changed Mind,Processed,778259.7
+584,21323,2024-06-04,Size Issue,Rejected,251867.23
+585,21339,2024-03-15,Wrong Item,Processed,720577.69
+586,21363,2023-05-31,Size Issue,Pending,105950.32
+587,21375,2024-06-29,Not as Described,Pending,194848.22
+588,21417,2026-01-31,Not as Described,Pending,485535.26
+589,21465,2023-10-28,Defective,Pending,87328.18
+590,21499,2025-09-21,Size Issue,Rejected,717354.86
+591,21515,2024-12-08,Not as Described,Pending,603536.66
+592,21536,2025-01-07,Not as Described,Processed,96745.47
+593,21540,2025-03-02,Not as Described,Processed,263302.49
+594,21623,2023-08-02,Wrong Item,Pending,255507.33
+595,21628,2023-09-04,Not as Described,Rejected,461232.89
+596,21641,2024-08-05,Defective,Pending,212134.37
+597,21707,2025-04-07,Size Issue,Processed,138092.72
+598,21714,2024-09-09,Defective,Pending,26118.62
+599,21726,2024-10-04,Defective,Pending,80956.48
+600,21738,2024-03-04,Not as Described,Processed,27700.85
+601,21755,2025-10-08,Changed Mind,Pending,399868.83
+602,21763,2023-05-08,Size Issue,Rejected,190510.07
+603,21780,2025-03-16,Defective,Pending,105346.19
+604,21817,2023-06-19,Defective,Processed,514131.17
+605,21855,2023-06-18,Not as Described,Pending,162434.27
+606,21862,2024-01-06,Defective,Processed,348191.0
+607,21998,2025-04-07,Wrong Item,Rejected,1011039.46
+608,22049,2024-01-31,Defective,Rejected,311143.59
+609,22050,2025-10-24,Changed Mind,Pending,112239.38
+610,22054,2023-12-01,Defective,Rejected,18643.31
+611,22061,2025-09-06,Defective,Pending,426449.91
+612,22084,2023-09-25,Changed Mind,Rejected,79760.88
+613,22115,2025-01-23,Size Issue,Processed,211925.22
+614,22338,2024-12-19,Wrong Item,Processed,130019.96
+615,22354,2023-10-15,Defective,Processed,43867.9
+616,22398,2024-12-02,Changed Mind,Processed,668326.4
+617,22422,2026-03-12,Size Issue,Pending,283775.8
+618,22424,2024-01-14,Wrong Item,Rejected,151034.48
+619,22437,2024-10-14,Size Issue,Processed,387992.92
+620,22476,2024-06-02,Changed Mind,Processed,483889.26
+621,22527,2023-07-06,Size Issue,Pending,144112.11
+622,22555,2025-08-23,Changed Mind,Rejected,206741.01
+623,22566,2025-02-22,Wrong Item,Rejected,448927.73
+624,22636,2025-03-18,Not as Described,Rejected,147624.84
+625,22637,2023-09-03,Wrong Item,Pending,529614.29
+626,22682,2026-04-05,Wrong Item,Pending,275295.65
+627,22721,2023-10-03,Defective,Rejected,55204.94
+628,22746,2025-04-06,Defective,Pending,211563.93
+629,22763,2023-06-16,Not as Described,Processed,101138.1
+630,22764,2026-03-19,Size Issue,Processed,284389.65
+631,22770,2025-12-04,Defective,Rejected,384999.48
+632,22771,2024-08-03,Size Issue,Rejected,166583.32
+633,22888,2025-06-23,Wrong Item,Processed,4291.02
+634,22946,2024-01-03,Wrong Item,Pending,71084.53
+635,22977,2025-04-24,Defective,Processed,351801.38
+636,23044,2024-05-23,Wrong Item,Rejected,73610.49
+637,23059,2024-12-19,Wrong Item,Rejected,265302.8
+638,23071,2025-02-09,Defective,Processed,285100.87
+639,23138,2025-04-23,Changed Mind,Rejected,130538.57
+640,23167,2024-09-23,Wrong Item,Processed,276376.99
+641,23175,2024-12-28,Wrong Item,Processed,284776.03
+642,23324,2025-04-20,Size Issue,Rejected,277319.89
+643,23372,2025-10-22,Wrong Item,Pending,230086.42
+644,23395,2025-12-05,Size Issue,Pending,154696.58
+645,23398,2025-07-14,Changed Mind,Pending,249151.42
+646,23418,2025-10-04,Defective,Pending,488963.18
+647,23430,2026-01-02,Changed Mind,Processed,497007.43
+648,23432,2025-05-21,Not as Described,Pending,240179.61
+649,23464,2024-06-11,Changed Mind,Processed,877418.19
+650,23465,2024-04-07,Changed Mind,Processed,205172.12
+651,23495,2024-12-10,Defective,Rejected,77510.68
+652,23540,2025-05-07,Not as Described,Rejected,51899.4
+653,23606,2024-10-06,Wrong Item,Pending,82745.07
+654,23667,2025-05-31,Size Issue,Rejected,58835.9
+655,23673,2025-11-21,Not as Described,Processed,14572.34
+656,23707,2025-08-08,Changed Mind,Rejected,420343.66
+657,23754,2023-11-15,Size Issue,Pending,74667.95
+658,23821,2024-01-17,Not as Described,Processed,725796.33
+659,23838,2023-05-08,Size Issue,Pending,107276.61
+660,23855,2026-01-08,Size Issue,Pending,133102.72
+661,23924,2023-04-14,Not as Described,Pending,754888.16
+662,23954,2024-08-11,Not as Described,Pending,863199.01
+663,23961,2025-01-10,Wrong Item,Rejected,139609.09
+664,23973,2023-09-29,Changed Mind,Rejected,478056.26
+665,23977,2025-07-30,Not as Described,Pending,517758.83
+666,23984,2023-05-27,Defective,Processed,636228.49
+667,23990,2025-08-16,Size Issue,Processed,670102.52
+668,24017,2023-04-24,Defective,Pending,182412.53
+669,24020,2023-11-14,Defective,Rejected,393840.56
+670,24073,2023-12-25,Wrong Item,Processed,67626.41
+671,24125,2024-01-25,Not as Described,Processed,215660.54
+672,24148,2024-09-05,Not as Described,Rejected,106541.62
+673,24160,2023-10-04,Not as Described,Processed,211256.25
+674,24187,2024-08-15,Size Issue,Processed,207424.99
+675,24209,2023-04-23,Defective,Rejected,547159.31
+676,24219,2025-01-22,Size Issue,Pending,489582.49
+677,24272,2024-02-26,Not as Described,Rejected,11778.21
+678,24276,2023-10-22,Not as Described,Pending,80088.52
+679,24308,2024-07-01,Defective,Pending,196328.2
+680,24363,2023-10-20,Not as Described,Rejected,332056.32
+681,24503,2026-01-08,Defective,Processed,182316.78
+682,24527,2023-12-16,Size Issue,Rejected,314214.04
+683,24557,2023-11-22,Changed Mind,Processed,74786.83
+684,24563,2023-06-13,Not as Described,Rejected,1084293.78
+685,24570,2025-07-20,Not as Described,Rejected,69652.56
+686,24582,2025-04-01,Not as Described,Pending,467672.23
+687,24659,2023-10-08,Changed Mind,Pending,79089.14
+688,24665,2024-11-21,Size Issue,Processed,400100.21
+689,24677,2025-07-14,Size Issue,Processed,797491.34
+690,24772,2024-11-13,Not as Described,Rejected,412234.21
+691,25002,2024-09-20,Changed Mind,Pending,170755.13
+692,25016,2025-02-01,Wrong Item,Pending,604699.85
+693,25032,2024-10-18,Changed Mind,Rejected,183251.67
+694,25050,2024-01-23,Defective,Pending,167226.01
+695,25109,2025-12-30,Size Issue,Processed,417059.95
+696,25126,2023-05-12,Size Issue,Processed,214899.26
+697,25131,2023-10-23,Size Issue,Rejected,169012.94
+698,25136,2024-10-02,Size Issue,Processed,128241.52
+699,25152,2024-12-19,Not as Described,Rejected,588139.55
+700,25156,2024-02-17,Not as Described,Pending,230929.39
+701,25242,2024-06-16,Size Issue,Pending,414906.9
+702,25309,2024-06-08,Defective,Rejected,347149.32
+703,25350,2023-07-14,Not as Described,Pending,1779.59
+704,25380,2023-05-11,Not as Described,Rejected,263900.0
+705,25439,2026-01-06,Defective,Rejected,501892.08
+706,25443,2025-08-09,Changed Mind,Processed,247831.19
+707,25520,2023-12-12,Wrong Item,Pending,200506.99
+708,25526,2026-01-01,Wrong Item,Processed,308206.3
+709,25527,2025-08-25,Wrong Item,Pending,417869.7
+710,25534,2024-05-26,Defective,Processed,122259.04
+711,25541,2025-07-07,Defective,Rejected,110509.53
+712,25579,2023-04-26,Defective,Pending,103681.08
+713,25595,2024-12-28,Not as Described,Pending,351148.2
+714,25610,2024-05-29,Not as Described,Pending,420785.71
+715,25632,2025-02-25,Changed Mind,Rejected,524517.41
+716,25655,2025-12-01,Not as Described,Processed,107988.49
+717,25774,2023-11-20,Changed Mind,Processed,194247.15
+718,25788,2024-08-31,Changed Mind,Processed,181652.43
+719,25805,2025-01-07,Defective,Rejected,417573.76
+720,25807,2025-11-29,Defective,Pending,450554.54
+721,25849,2025-02-12,Size Issue,Rejected,199553.81
+722,25858,2024-05-03,Defective,Processed,123509.28
+723,25932,2023-10-14,Wrong Item,Processed,365586.13
+724,26002,2025-11-29,Wrong Item,Rejected,206286.89
+725,26035,2025-02-04,Defective,Rejected,833751.5
+726,26043,2025-06-01,Not as Described,Rejected,85453.74
+727,26083,2024-08-12,Not as Described,Pending,542199.99
+728,26107,2023-12-21,Not as Described,Pending,489615.82
+729,26185,2024-08-12,Not as Described,Processed,169114.93
+730,26235,2024-09-25,Wrong Item,Pending,152966.25
+731,26262,2026-04-16,Defective,Processed,608218.2
+732,26267,2025-12-01,Wrong Item,Rejected,211043.72
+733,26279,2025-05-08,Changed Mind,Processed,187077.78
+734,26314,2025-02-13,Wrong Item,Pending,94997.84
+735,26318,2023-07-04,Changed Mind,Rejected,421864.49
+736,26325,2023-12-05,Size Issue,Pending,598136.48
+737,26355,2025-07-21,Not as Described,Processed,290928.66
+738,26361,2024-12-04,Size Issue,Pending,10756.2
+739,26369,2025-02-14,Not as Described,Processed,176099.78
+740,26371,2025-04-06,Changed Mind,Pending,3621.74
+741,26377,2025-01-04,Changed Mind,Rejected,402393.2
+742,26379,2024-01-07,Defective,Rejected,424661.63
+743,26415,2025-06-25,Wrong Item,Pending,570901.1
+744,26425,2025-12-05,Changed Mind,Processed,540741.62
+745,26468,2026-03-01,Not as Described,Rejected,343723.23
+746,26472,2025-03-25,Defective,Processed,150676.72
+747,26493,2024-07-08,Not as Described,Pending,693916.15
+748,26515,2023-05-07,Size Issue,Processed,228983.79
+749,26576,2026-01-20,Wrong Item,Pending,369751.85
+750,26607,2025-06-16,Defective,Pending,61491.12
+751,26615,2023-04-28,Changed Mind,Pending,451821.84
+752,26639,2023-11-14,Size Issue,Processed,396260.37
+753,26707,2025-02-22,Wrong Item,Processed,94100.43
+754,26810,2025-11-12,Defective,Pending,222843.82
+755,26900,2026-01-30,Size Issue,Rejected,662.55
+756,26924,2023-11-11,Wrong Item,Processed,3637.42
+757,27068,2023-12-16,Defective,Rejected,26262.76
+758,27074,2023-08-26,Changed Mind,Pending,424020.34
+759,27083,2024-12-14,Changed Mind,Processed,60796.65
+760,27098,2024-07-03,Changed Mind,Processed,230888.59
+761,27103,2024-09-01,Changed Mind,Pending,331066.76
+762,27112,2025-08-16,Not as Described,Rejected,106147.4
+763,27189,2023-07-20,Defective,Rejected,421457.49
+764,27220,2025-01-10,Defective,Processed,2266.84
+765,27267,2025-01-22,Defective,Pending,13703.31
+766,27332,2023-11-20,Wrong Item,Processed,75091.32
+767,27339,2024-01-08,Not as Described,Processed,112910.35
+768,27361,2024-07-08,Not as Described,Pending,462125.98
+769,27393,2024-05-11,Defective,Rejected,266812.11
+770,27478,2024-12-31,Not as Described,Rejected,195870.67
+771,27510,2025-10-14,Defective,Pending,137700.05
+772,27521,2024-11-17,Changed Mind,Processed,88379.61
+773,27550,2025-08-30,Defective,Processed,279721.84
+774,27656,2024-06-12,Not as Described,Pending,253570.95
+775,27660,2024-10-23,Size Issue,Rejected,173046.95
+776,27701,2026-01-16,Changed Mind,Pending,184039.12
+777,27723,2024-12-19,Defective,Rejected,4389.88
+778,27735,2025-09-04,Size Issue,Rejected,390793.94
+779,27749,2023-08-12,Wrong Item,Pending,182095.92
+780,27799,2023-08-28,Wrong Item,Rejected,288270.95
+781,27801,2025-10-29,Defective,Processed,56415.85
+782,27802,2024-02-20,Not as Described,Pending,345691.32
+783,27840,2026-02-28,Not as Described,Processed,325580.58
+784,27890,2025-09-06,Defective,Pending,426390.37
+785,27924,2025-11-25,Defective,Processed,96294.55
+786,27997,2025-11-12,Size Issue,Rejected,191363.72
+787,28045,2025-11-29,Defective,Processed,340124.37
+788,28093,2024-09-06,Wrong Item,Pending,117507.58
+789,28113,2026-01-15,Changed Mind,Rejected,238402.0
+790,28191,2023-04-21,Not as Described,Processed,36122.56
+791,28212,2023-10-30,Changed Mind,Rejected,569228.3
+792,28310,2024-01-17,Size Issue,Pending,79803.49
+793,28314,2025-07-09,Defective,Processed,55698.14
+794,28321,2024-02-05,Size Issue,Rejected,674172.37
+795,28354,2025-07-20,Changed Mind,Pending,329537.19
+796,28363,2023-08-30,Defective,Rejected,293597.24
+797,28400,2025-10-06,Not as Described,Rejected,466840.61
+798,28455,2025-03-03,Wrong Item,Processed,308493.11
+799,28602,2023-05-06,Changed Mind,Rejected,73746.78
+800,28613,2023-10-24,Changed Mind,Processed,442688.76
+801,28734,2024-01-28,Not as Described,Pending,24031.1
+802,28743,2024-08-11,Wrong Item,Processed,276113.91
+803,28754,2024-02-23,Wrong Item,Rejected,272475.31
+804,28758,2025-12-11,Defective,Rejected,261752.49
+805,28760,2023-04-26,Defective,Pending,158697.11
+806,28815,2026-01-19,Size Issue,Rejected,150837.32
+807,28824,2026-03-17,Not as Described,Rejected,519753.1
+808,28858,2025-10-13,Defective,Processed,186687.84
+809,28872,2025-07-04,Changed Mind,Processed,110389.61
+810,28966,2026-01-16,Not as Described,Rejected,369830.16
+811,28983,2024-09-16,Wrong Item,Rejected,514272.78
+812,29012,2024-05-21,Wrong Item,Processed,124357.89
+813,29022,2025-06-25,Defective,Pending,246764.91
+814,29027,2025-11-12,Not as Described,Pending,104588.49
+815,29057,2023-12-18,Not as Described,Pending,368321.98
+816,29069,2025-05-08,Defective,Processed,65556.76
+817,29090,2023-09-23,Wrong Item,Pending,34063.46
+818,29110,2024-09-22,Size Issue,Pending,272902.25
+819,29203,2025-02-13,Changed Mind,Processed,451112.48
+820,29207,2025-11-15,Changed Mind,Rejected,510928.53
+821,29226,2024-07-25,Size Issue,Pending,284312.68
+822,29289,2025-10-16,Changed Mind,Processed,872438.18
+823,29332,2024-05-21,Defective,Rejected,146427.67
+824,29394,2024-03-25,Not as Described,Rejected,458158.23
+825,29422,2024-05-20,Defective,Rejected,177378.48
+826,29468,2025-05-27,Not as Described,Pending,356861.7
+827,29481,2023-06-05,Size Issue,Pending,978854.23
+828,29634,2024-06-07,Changed Mind,Rejected,218832.72
+829,29638,2025-06-14,Defective,Pending,815247.71
+830,29680,2025-07-07,Wrong Item,Rejected,7019.24
+831,29712,2025-07-04,Not as Described,Rejected,470523.94
+832,29718,2023-11-14,Size Issue,Pending,438729.08
+833,29783,2025-03-17,Not as Described,Pending,285947.23
+834,29785,2025-09-26,Not as Described,Rejected,208099.84
+835,29811,2025-10-09,Size Issue,Pending,4501.05
+836,29836,2025-01-10,Not as Described,Processed,404194.04
+837,29935,2023-07-18,Size Issue,Rejected,208780.51
+838,29967,2023-10-14,Changed Mind,Pending,88579.36
+839,29980,2025-01-23,Wrong Item,Rejected,660516.3
+840,29981,2025-02-25,Size Issue,Pending,656738.46
+841,30017,2024-01-27,Defective,Rejected,182813.42
+842,30044,2023-09-26,Size Issue,Rejected,125848.27
+843,30052,2025-09-27,Changed Mind,Rejected,175044.9
+844,30100,2025-08-12,Defective,Rejected,166783.97
+845,30131,2025-04-24,Defective,Pending,138715.84
+846,30200,2024-11-27,Wrong Item,Pending,522298.77
+847,30242,2026-01-16,Size Issue,Processed,483297.44
+848,30250,2026-03-04,Changed Mind,Pending,66248.9
+849,30283,2023-10-09,Changed Mind,Processed,508605.03
+850,30317,2025-08-21,Defective,Pending,402934.97
+851,30412,2023-08-16,Not as Described,Pending,327038.34
+852,30438,2024-09-16,Wrong Item,Rejected,330071.48
+853,30446,2025-12-26,Defective,Pending,68360.36
+854,30475,2025-10-23,Wrong Item,Pending,191253.27
+855,30506,2023-12-23,Size Issue,Processed,816187.61
+856,30543,2024-01-16,Changed Mind,Processed,65326.63
+857,30606,2023-10-12,Wrong Item,Processed,651197.54
+858,30627,2025-04-15,Defective,Processed,613374.47
+859,30756,2023-05-08,Not as Described,Rejected,13334.67
+860,30790,2025-01-10,Changed Mind,Processed,246202.6
+861,30802,2025-02-13,Changed Mind,Rejected,790167.54
+862,30849,2024-05-19,Changed Mind,Rejected,177366.82
+863,30853,2024-05-02,Size Issue,Processed,183773.38
+864,30897,2024-07-28,Changed Mind,Processed,159381.15
+865,30902,2024-05-17,Defective,Processed,104141.58
+866,30926,2025-06-03,Defective,Processed,120102.47
+867,30951,2025-10-16,Wrong Item,Rejected,389429.71
+868,31038,2026-03-21,Size Issue,Pending,255305.96
+869,31072,2024-07-08,Changed Mind,Pending,361912.03
+870,31083,2023-09-07,Changed Mind,Pending,245677.96
+871,31103,2024-01-30,Size Issue,Processed,366679.52
+872,31125,2023-09-09,Wrong Item,Processed,296779.71
+873,31133,2025-03-21,Size Issue,Rejected,186893.96
+874,31241,2023-09-19,Wrong Item,Pending,548472.38
+875,31308,2023-06-15,Size Issue,Processed,4337.81
+876,31372,2025-08-04,Changed Mind,Rejected,234576.06
+877,31438,2025-06-24,Not as Described,Pending,751586.41
+878,31473,2025-01-02,Defective,Pending,551190.63
+879,31482,2026-02-03,Changed Mind,Pending,3530.95
+880,31501,2024-11-15,Wrong Item,Processed,348905.91
+881,31526,2025-04-03,Not as Described,Processed,328485.23
+882,31588,2024-08-20,Wrong Item,Rejected,79797.03
+883,31592,2023-07-13,Defective,Processed,388339.03
+884,31595,2024-04-12,Size Issue,Pending,68932.15
+885,31636,2024-02-06,Not as Described,Pending,307135.07
+886,31790,2026-03-15,Wrong Item,Processed,468912.6
+887,31796,2025-05-15,Defective,Pending,114094.7
+888,31901,2023-04-27,Not as Described,Rejected,294010.22
+889,31915,2024-12-22,Changed Mind,Processed,372706.56
+890,31924,2023-05-31,Wrong Item,Processed,356369.16
+891,31932,2025-06-20,Defective,Processed,364502.12
+892,32031,2024-08-24,Wrong Item,Rejected,58349.46
+893,32057,2025-04-18,Changed Mind,Processed,477328.52
+894,32078,2026-01-11,Not as Described,Rejected,425327.94
+895,32110,2024-08-18,Size Issue,Processed,320753.74
+896,32199,2025-08-24,Defective,Pending,53554.24
+897,32213,2026-01-21,Wrong Item,Processed,86563.37
+898,32217,2023-05-27,Defective,Pending,608523.35
+899,32249,2025-12-11,Not as Described,Pending,687960.57
+900,32352,2025-09-18,Wrong Item,Pending,205194.22
+901,32372,2023-08-06,Defective,Pending,238174.73
+902,32396,2024-02-26,Defective,Rejected,50937.48
+903,32398,2023-05-04,Size Issue,Pending,437387.53
+904,32435,2025-04-29,Defective,Rejected,62537.0
+905,32444,2024-05-22,Changed Mind,Pending,148212.6
+906,32477,2025-09-27,Not as Described,Processed,177417.05
+907,32491,2024-04-11,Wrong Item,Processed,81214.56
+908,32559,2024-07-21,Size Issue,Pending,277462.47
+909,32574,2026-01-03,Size Issue,Processed,191747.11
+910,32636,2025-05-25,Wrong Item,Rejected,254479.38
+911,32645,2025-04-05,Size Issue,Rejected,318773.92
+912,32654,2026-04-08,Wrong Item,Pending,665578.38
+913,32668,2023-12-25,Not as Described,Pending,419820.84
+914,32672,2024-08-14,Wrong Item,Pending,216944.06
+915,32679,2023-05-08,Wrong Item,Pending,320821.64
+916,32767,2026-03-29,Wrong Item,Rejected,840141.69
+917,32772,2024-08-22,Changed Mind,Processed,284088.69
+918,32848,2024-10-26,Size Issue,Pending,626540.65
+919,32853,2025-08-20,Changed Mind,Rejected,164662.72
+920,32874,2024-05-17,Size Issue,Rejected,462369.02
+921,32934,2024-05-11,Changed Mind,Pending,102699.63
+922,33067,2023-10-08,Defective,Processed,799168.13
+923,33203,2025-03-24,Size Issue,Pending,172285.89
+924,33241,2024-06-20,Changed Mind,Processed,414217.33
+925,33273,2024-07-03,Changed Mind,Rejected,76740.28
+926,33321,2025-10-03,Size Issue,Rejected,376890.59
+927,33362,2024-11-30,Wrong Item,Rejected,218344.46
+928,33386,2024-01-12,Defective,Pending,87062.35
+929,33392,2025-03-30,Not as Described,Pending,354114.74
+930,33462,2023-12-10,Defective,Rejected,16616.54
+931,33552,2024-11-19,Size Issue,Pending,74666.29
+932,33556,2025-06-08,Changed Mind,Processed,254781.82
+933,33583,2023-10-31,Size Issue,Rejected,104895.7
+934,33588,2025-11-07,Wrong Item,Processed,152911.44
+935,33621,2026-01-06,Not as Described,Rejected,200324.28
+936,33688,2025-05-04,Wrong Item,Rejected,994113.04
+937,33774,2026-01-12,Wrong Item,Rejected,305355.0
+938,33857,2025-06-14,Size Issue,Pending,451817.41
+939,33924,2024-09-01,Size Issue,Processed,1020211.73
+940,33937,2023-10-23,Size Issue,Rejected,385967.89
+941,33975,2025-09-11,Not as Described,Rejected,712785.24
+942,34032,2024-04-26,Defective,Rejected,369022.84
+943,34059,2025-08-13,Defective,Rejected,325631.54
+944,34061,2024-11-14,Changed Mind,Pending,368735.31
+945,34091,2023-06-25,Changed Mind,Pending,1052291.2
+946,34109,2025-03-01,Changed Mind,Processed,122967.17
+947,34110,2025-01-06,Wrong Item,Rejected,540698.19
+948,34152,2025-08-26,Not as Described,Rejected,725553.28
+949,34170,2024-11-14,Size Issue,Rejected,848824.03
+950,34223,2025-08-05,Changed Mind,Pending,238277.52
+951,34227,2023-07-13,Size Issue,Processed,103280.25
+952,34299,2025-01-26,Wrong Item,Rejected,224404.92
+953,34399,2025-01-21,Wrong Item,Processed,86641.05
+954,34532,2026-04-01,Size Issue,Rejected,521994.39
+955,34571,2024-10-15,Changed Mind,Pending,400570.97
+956,34587,2024-01-24,Wrong Item,Processed,1320.35
+957,34619,2025-12-29,Not as Described,Rejected,377791.82
+958,34639,2024-08-10,Size Issue,Processed,60470.33
+959,34640,2024-07-11,Not as Described,Processed,233483.91
+960,34647,2025-04-21,Defective,Processed,1313.1
+961,34653,2025-06-10,Changed Mind,Pending,97019.44
+962,34855,2025-11-19,Changed Mind,Rejected,11491.38
+963,34918,2023-10-30,Defective,Pending,311776.98
+964,35002,2024-05-22,Not as Described,Rejected,111380.57
+965,35026,2026-03-21,Wrong Item,Pending,37814.83
+966,35084,2024-09-07,Changed Mind,Processed,60692.81
+967,35187,2023-10-07,Not as Described,Pending,688394.97
+968,35265,2025-07-28,Not as Described,Pending,566016.77
+969,35276,2024-04-28,Defective,Pending,184340.97
+970,35280,2024-03-11,Wrong Item,Rejected,281753.07
+971,35301,2025-12-21,Not as Described,Rejected,6358.99
+972,35406,2024-02-11,Defective,Pending,723.13
+973,35427,2024-07-27,Size Issue,Rejected,484494.57
+974,35434,2024-09-06,Not as Described,Rejected,272529.72
+975,35463,2025-02-07,Wrong Item,Pending,151048.01
+976,35566,2023-05-22,Defective,Processed,167289.84
+977,35606,2024-01-01,Changed Mind,Pending,326155.4
+978,35633,2025-09-03,Not as Described,Rejected,64877.25
+979,35688,2023-05-10,Size Issue,Processed,154866.21
+980,35698,2024-03-29,Size Issue,Rejected,348633.07
+981,35699,2024-09-08,Size Issue,Pending,79576.88
+982,35728,2024-02-15,Wrong Item,Rejected,174422.23
+983,35740,2025-08-25,Not as Described,Pending,9213.77
+984,35771,2025-07-04,Wrong Item,Pending,330815.69
+985,35848,2024-04-22,Changed Mind,Rejected,103258.02
+986,35866,2025-02-16,Defective,Pending,210701.36
+987,35896,2023-07-05,Size Issue,Processed,271634.39
+988,35910,2025-08-30,Not as Described,Pending,30978.36
+989,35924,2026-02-22,Defective,Pending,87245.82
+990,35931,2023-11-20,Wrong Item,Processed,368287.66
+991,36024,2023-07-26,Defective,Pending,34913.63
+992,36036,2023-07-16,Not as Described,Processed,427647.35
+993,36078,2024-03-07,Defective,Pending,498441.95
+994,36086,2024-07-10,Changed Mind,Pending,637124.64
+995,36116,2025-10-15,Changed Mind,Processed,335427.97
+996,36132,2024-12-08,Size Issue,Pending,498901.87
+997,36152,2025-10-01,Changed Mind,Processed,783914.01
+998,36183,2024-06-17,Changed Mind,Processed,36524.86
+999,36191,2024-12-11,Not as Described,Pending,31157.95
+1000,36214,2023-11-26,Not as Described,Rejected,59476.81
+1001,36302,2025-08-30,Defective,Rejected,57921.49
+1002,36354,2025-11-22,Size Issue,Rejected,54278.96
+1003,36434,2023-06-06,Defective,Processed,439134.8
+1004,36448,2023-09-17,Wrong Item,Pending,95794.85
+1005,36501,2025-12-15,Not as Described,Processed,610126.08
+1006,36527,2024-09-10,Defective,Processed,7514.31
+1007,36607,2024-10-16,Size Issue,Rejected,568346.96
+1008,36633,2026-01-21,Changed Mind,Pending,58534.38
+1009,36667,2024-08-25,Wrong Item,Pending,265944.15
+1010,36681,2024-07-29,Not as Described,Rejected,1092958.91
+1011,36771,2025-06-19,Size Issue,Pending,194339.81
+1012,36789,2025-02-27,Wrong Item,Rejected,683874.51
+1013,36820,2025-08-23,Size Issue,Processed,162990.19
+1014,36848,2023-07-31,Defective,Rejected,528260.93
+1015,36875,2023-08-24,Size Issue,Rejected,870241.09
+1016,36885,2025-09-29,Wrong Item,Pending,55342.44
+1017,36959,2024-04-27,Not as Described,Rejected,376515.36
+1018,36999,2024-11-01,Wrong Item,Pending,89087.75
+1019,37063,2023-10-05,Changed Mind,Processed,88852.95
+1020,37155,2024-08-14,Not as Described,Processed,52947.7
+1021,37221,2023-04-27,Defective,Pending,86374.89
+1022,37230,2025-11-15,Defective,Processed,187082.58
+1023,37249,2024-08-22,Size Issue,Pending,297192.33
+1024,37276,2023-06-21,Defective,Rejected,117947.14
+1025,37281,2024-08-25,Changed Mind,Pending,394797.57
+1026,37318,2024-09-02,Defective,Processed,452359.09
+1027,37407,2023-08-07,Defective,Processed,105458.79
+1028,37444,2024-09-17,Wrong Item,Pending,396759.96
+1029,37451,2025-05-07,Wrong Item,Pending,260329.06
+1030,37456,2025-09-10,Defective,Pending,295218.15
+1031,37561,2023-10-12,Size Issue,Rejected,268356.47
+1032,37580,2024-04-09,Size Issue,Pending,58054.32
+1033,37649,2023-04-27,Defective,Rejected,15897.2
+1034,37658,2024-04-22,Not as Described,Pending,32120.38
+1035,37712,2024-11-18,Size Issue,Pending,157049.29
+1036,37732,2023-08-03,Not as Described,Pending,190038.67
+1037,37760,2025-12-05,Defective,Rejected,468428.4
+1038,37786,2023-05-20,Wrong Item,Processed,299140.67
+1039,37791,2024-12-09,Size Issue,Pending,545773.31
+1040,37807,2023-05-23,Changed Mind,Rejected,234713.9
+1041,37817,2024-02-15,Changed Mind,Pending,24661.28
+1042,37831,2024-04-28,Size Issue,Rejected,510684.98
+1043,37891,2023-06-17,Changed Mind,Rejected,577620.32
+1044,37910,2025-02-26,Size Issue,Rejected,4705.97
+1045,37963,2024-08-30,Wrong Item,Pending,29145.52
+1046,38028,2024-11-07,Not as Described,Processed,585701.32
+1047,38029,2025-06-28,Size Issue,Rejected,88570.58
+1048,38112,2025-11-28,Not as Described,Pending,733414.96
+1049,38178,2023-09-15,Not as Described,Processed,834628.61
+1050,38184,2023-06-29,Defective,Processed,314460.01
+1051,38192,2025-02-10,Wrong Item,Processed,359508.03
+1052,38218,2025-04-23,Wrong Item,Pending,365009.68
+1053,38250,2025-03-12,Changed Mind,Rejected,466827.36
+1054,38283,2025-12-28,Defective,Rejected,634243.15
+1055,38287,2023-07-26,Wrong Item,Pending,371776.59
+1056,38319,2024-10-17,Size Issue,Pending,267333.87
+1057,38352,2025-10-02,Changed Mind,Processed,312001.24
+1058,38485,2024-01-01,Defective,Pending,157976.35
+1059,38500,2024-03-21,Wrong Item,Processed,354658.03
+1060,38610,2024-09-15,Size Issue,Rejected,240035.79
+1061,38614,2025-01-22,Size Issue,Processed,9672.97
+1062,38652,2023-07-19,Wrong Item,Rejected,3582.6
+1063,38673,2026-02-18,Wrong Item,Rejected,57411.82
+1064,38688,2023-10-04,Size Issue,Pending,277768.01
+1065,38707,2024-01-04,Changed Mind,Processed,239269.33
+1066,38792,2023-10-11,Not as Described,Pending,417445.19
+1067,38802,2025-12-13,Wrong Item,Processed,397114.33
+1068,38862,2023-09-06,Not as Described,Pending,410771.49
+1069,38864,2025-06-15,Wrong Item,Processed,365242.03
+1070,38889,2025-05-20,Wrong Item,Pending,310479.49
+1071,38931,2023-10-12,Defective,Rejected,764695.77
+1072,38933,2024-08-27,Not as Described,Rejected,229692.51
+1073,38939,2024-11-08,Changed Mind,Pending,397840.95
+1074,39036,2023-07-13,Changed Mind,Processed,113437.61
+1075,39082,2025-11-09,Not as Described,Pending,69677.83
+1076,39108,2023-07-14,Wrong Item,Pending,1222.12
+1077,39132,2024-02-13,Wrong Item,Pending,76863.95
+1078,39140,2025-03-31,Wrong Item,Pending,312124.46
+1079,39141,2024-03-05,Size Issue,Processed,93440.7
+1080,39305,2024-03-28,Size Issue,Pending,211970.29
+1081,39311,2023-10-07,Changed Mind,Rejected,102827.89
+1082,39367,2024-10-27,Not as Described,Processed,244918.13
+1083,39423,2024-10-06,Wrong Item,Processed,507060.95
+1084,39427,2025-11-28,Defective,Processed,257793.02
+1085,39437,2023-09-30,Wrong Item,Processed,114455.94
+1086,39453,2026-02-19,Not as Described,Pending,308791.87
+1087,39492,2025-11-19,Defective,Rejected,411828.17
+1088,39521,2024-09-09,Defective,Pending,47120.48
+1089,39535,2023-05-05,Wrong Item,Processed,131017.56
+1090,39570,2025-07-17,Size Issue,Pending,182513.88
+1091,39600,2024-08-23,Not as Described,Rejected,116343.04
+1092,39608,2024-12-11,Wrong Item,Rejected,478107.63
+1093,39611,2024-05-14,Not as Described,Rejected,100126.7
+1094,39617,2025-02-26,Wrong Item,Rejected,161881.46
+1095,39687,2024-12-23,Wrong Item,Processed,181565.94
+1096,39702,2025-05-04,Size Issue,Pending,853465.88
+1097,39721,2025-08-12,Defective,Processed,445246.03
+1098,39918,2025-03-05,Size Issue,Pending,441949.05
+1099,39963,2024-10-12,Size Issue,Processed,12173.35
+1100,40059,2024-10-06,Defective,Rejected,253438.32
+1101,40116,2025-01-25,Defective,Pending,456741.43
+1102,40155,2024-10-04,Wrong Item,Rejected,309596.87
+1103,40189,2024-12-15,Not as Described,Rejected,10891.77
+1104,40191,2023-06-12,Wrong Item,Processed,137312.18
+1105,40218,2023-08-13,Changed Mind,Rejected,4753.67
+1106,40268,2024-03-03,Changed Mind,Processed,757097.71
+1107,40284,2025-11-14,Wrong Item,Pending,199385.86
+1108,40323,2024-01-06,Defective,Rejected,76876.35
+1109,40363,2025-05-24,Changed Mind,Processed,374956.94
+1110,40387,2025-02-04,Size Issue,Rejected,177985.5
+1111,40428,2026-01-17,Wrong Item,Pending,268957.8
+1112,40440,2025-04-16,Wrong Item,Rejected,430037.16
+1113,40471,2023-06-24,Changed Mind,Rejected,185349.91
+1114,40526,2025-02-17,Not as Described,Rejected,559857.47
+1115,40576,2024-05-28,Size Issue,Processed,163629.62
+1116,40597,2025-12-04,Changed Mind,Rejected,318471.84
+1117,40625,2025-07-04,Wrong Item,Rejected,76161.13
+1118,40633,2026-02-26,Size Issue,Rejected,168339.28
+1119,40660,2025-07-20,Defective,Pending,254629.26
+1120,40702,2025-07-02,Defective,Pending,310539.7
+1121,40720,2025-07-27,Not as Described,Pending,66895.69
+1122,40727,2026-01-28,Size Issue,Rejected,62319.16
+1123,40855,2025-03-27,Not as Described,Processed,115924.0
+1124,40862,2024-06-20,Not as Described,Processed,51800.96
+1125,40898,2026-01-29,Size Issue,Rejected,652107.46
+1126,40940,2025-01-26,Changed Mind,Rejected,217384.01
+1127,40965,2024-12-19,Changed Mind,Rejected,936177.41
+1128,41080,2024-10-04,Wrong Item,Processed,90458.23
+1129,41150,2025-11-06,Not as Described,Processed,553687.31
+1130,41182,2024-10-10,Wrong Item,Processed,250580.91
+1131,41209,2023-05-16,Not as Described,Processed,84363.61
+1132,41225,2025-03-10,Size Issue,Pending,171166.45
+1133,41265,2026-03-22,Not as Described,Processed,443513.72
+1134,41295,2024-09-05,Not as Described,Processed,62559.93
+1135,41308,2025-04-10,Not as Described,Processed,1322066.64
+1136,41357,2025-04-28,Wrong Item,Rejected,214701.96
+1137,41387,2024-03-16,Not as Described,Pending,268377.84
+1138,41432,2025-03-06,Wrong Item,Processed,498050.66
+1139,41471,2024-11-15,Defective,Rejected,155594.14
+1140,41487,2024-05-11,Not as Described,Rejected,471686.88
+1141,41558,2024-03-07,Wrong Item,Pending,266202.12
+1142,41592,2024-08-02,Size Issue,Rejected,364559.39
+1143,41627,2026-02-22,Wrong Item,Pending,146889.75
+1144,41661,2025-07-20,Size Issue,Processed,90793.35
+1145,41666,2023-06-07,Size Issue,Rejected,29080.55
+1146,41670,2024-02-28,Size Issue,Rejected,541082.58
+1147,41801,2025-07-10,Changed Mind,Rejected,573729.25
+1148,41845,2026-03-08,Size Issue,Rejected,78547.72
+1149,41849,2025-10-24,Wrong Item,Processed,254207.04
+1150,41869,2023-12-13,Defective,Processed,386755.62
+1151,41891,2024-12-25,Changed Mind,Processed,692379.29
+1152,41966,2024-07-11,Defective,Processed,534494.95
+1153,41986,2023-07-23,Size Issue,Rejected,263302.32
+1154,41991,2025-03-22,Not as Described,Processed,523777.33
+1155,42043,2024-10-29,Size Issue,Pending,774238.58
+1156,42045,2023-09-07,Size Issue,Rejected,531116.95
+1157,42089,2025-02-15,Defective,Processed,27031.94
+1158,42100,2023-12-08,Wrong Item,Processed,22258.05
+1159,42103,2023-05-22,Not as Described,Rejected,111024.88
+1160,42207,2023-06-15,Not as Described,Rejected,421987.92
+1161,42212,2024-11-11,Changed Mind,Processed,333893.02
+1162,42254,2025-05-04,Defective,Rejected,129027.35
+1163,42382,2024-07-03,Size Issue,Rejected,101591.63
+1164,42399,2023-08-24,Defective,Pending,515642.24
+1165,42420,2024-03-04,Size Issue,Pending,135197.35
+1166,42530,2025-05-09,Wrong Item,Processed,104978.13
+1167,42591,2026-03-23,Changed Mind,Pending,273303.52
+1168,42602,2025-12-14,Wrong Item,Rejected,105182.87
+1169,42637,2025-09-04,Defective,Processed,132873.51
+1170,42643,2024-09-29,Wrong Item,Processed,362770.14
+1171,42647,2024-09-19,Defective,Rejected,110371.28
+1172,42711,2025-11-19,Not as Described,Rejected,685757.46
+1173,42718,2024-01-20,Defective,Rejected,194131.29
+1174,42778,2023-09-17,Not as Described,Processed,118725.17
+1175,42808,2024-03-12,Size Issue,Processed,31117.33
+1176,42865,2024-06-09,Not as Described,Pending,304990.36
+1177,42950,2025-12-29,Not as Described,Processed,373355.89
+1178,42975,2025-03-31,Defective,Pending,187210.63
+1179,42996,2024-03-03,Defective,Processed,108577.45
+1180,43004,2023-05-27,Changed Mind,Processed,106662.66
+1181,43008,2024-10-23,Wrong Item,Pending,234852.7
+1182,43026,2024-09-15,Defective,Rejected,103916.41
+1183,43032,2025-12-27,Wrong Item,Rejected,223475.9
+1184,43161,2023-11-16,Wrong Item,Pending,431894.2
+1185,43273,2025-12-20,Wrong Item,Pending,214667.96
+1186,43299,2024-05-06,Size Issue,Rejected,530502.73
+1187,43465,2024-05-24,Changed Mind,Processed,648452.43
+1188,43498,2025-07-26,Not as Described,Processed,7750.99
+1189,43512,2024-09-10,Not as Described,Rejected,136348.59
+1190,43518,2025-10-05,Size Issue,Pending,304061.98
+1191,43601,2024-10-09,Defective,Rejected,320411.04
+1192,43619,2023-11-13,Defective,Rejected,94169.47
+1193,43694,2023-10-21,Changed Mind,Rejected,628705.5
+1194,43733,2025-10-21,Size Issue,Processed,346707.14
+1195,43756,2025-08-27,Size Issue,Pending,13661.29
+1196,43789,2026-04-14,Not as Described,Rejected,52458.21
+1197,43809,2024-07-08,Changed Mind,Processed,50515.88
+1198,43834,2024-10-15,Wrong Item,Rejected,269024.67
+1199,43896,2025-02-17,Size Issue,Processed,126341.51
+1200,43944,2023-09-02,Changed Mind,Rejected,73985.94
+1201,43948,2025-02-28,Not as Described,Pending,174390.96
+1202,44034,2024-02-08,Size Issue,Processed,53124.06
+1203,44050,2024-09-19,Not as Described,Pending,118937.79
+1204,44060,2024-10-27,Defective,Pending,198133.44
+1205,44068,2024-08-16,Changed Mind,Rejected,347768.78
+1206,44122,2025-11-12,Size Issue,Rejected,446590.07
+1207,44148,2026-01-09,Wrong Item,Pending,213894.59
+1208,44192,2024-12-13,Defective,Pending,221182.12
+1209,44198,2025-06-17,Wrong Item,Rejected,23414.05
+1210,44245,2024-08-28,Size Issue,Pending,200042.62
+1211,44307,2023-08-02,Not as Described,Processed,32004.16
+1212,44322,2023-10-14,Not as Described,Rejected,432034.67
+1213,44362,2024-09-09,Wrong Item,Pending,427676.26
+1214,44448,2025-10-06,Changed Mind,Processed,29282.1
+1215,44504,2025-04-09,Defective,Processed,127293.97
+1216,44514,2025-10-03,Defective,Processed,8036.62
+1217,44517,2023-06-29,Not as Described,Pending,428098.62
+1218,44556,2023-12-25,Size Issue,Processed,634995.65
+1219,44595,2025-03-01,Wrong Item,Pending,70150.86
+1220,44611,2023-07-22,Not as Described,Processed,129266.95
+1221,44642,2024-12-31,Not as Described,Rejected,389449.23
+1222,44671,2023-05-11,Size Issue,Processed,145208.44
+1223,44672,2024-06-16,Not as Described,Rejected,298211.68
+1224,44723,2023-06-21,Changed Mind,Processed,613995.26
+1225,44730,2025-10-07,Wrong Item,Rejected,194245.99
+1226,44759,2026-01-20,Size Issue,Processed,425347.67
+1227,44780,2023-08-28,Defective,Processed,275847.88
+1228,44789,2025-12-30,Changed Mind,Pending,15105.98
+1229,44797,2024-03-21,Size Issue,Rejected,56417.01
+1230,44805,2024-01-08,Changed Mind,Processed,271478.53
+1231,44825,2023-10-15,Size Issue,Processed,166452.05
+1232,44831,2026-03-08,Changed Mind,Processed,191678.77
+1233,44862,2025-12-14,Not as Described,Processed,317189.01
+1234,44889,2025-02-26,Changed Mind,Processed,68742.42
+1235,44931,2024-12-30,Size Issue,Pending,772483.14
+1236,44952,2023-09-02,Defective,Rejected,322993.75
+1237,44956,2023-08-21,Wrong Item,Processed,245198.29
+1238,44981,2023-05-24,Changed Mind,Rejected,218864.59
+1239,45000,2024-08-03,Not as Described,Processed,138195.23
+1240,45011,2024-05-18,Wrong Item,Processed,114786.0
+1241,45023,2023-11-05,Not as Described,Processed,207943.37
+1242,45033,2025-06-26,Changed Mind,Processed,13408.42
+1243,45061,2023-07-22,Size Issue,Processed,588343.69
+1244,45077,2023-12-01,Changed Mind,Pending,88333.02
+1245,45187,2024-04-02,Size Issue,Pending,226455.45
+1246,45329,2025-01-02,Not as Described,Processed,719850.9
+1247,45398,2024-04-05,Size Issue,Rejected,337683.2
+1248,45465,2025-12-04,Not as Described,Pending,10081.13
+1249,45475,2024-06-28,Not as Described,Rejected,4348.79
+1250,45499,2024-05-04,Wrong Item,Pending,397957.38
+1251,45541,2023-07-30,Defective,Rejected,414838.56
+1252,45562,2024-02-14,Defective,Processed,153231.99
+1253,45653,2025-08-06,Not as Described,Rejected,400915.09
+1254,45702,2025-01-29,Not as Described,Processed,142766.79
+1255,45714,2023-05-22,Changed Mind,Rejected,86942.4
+1256,45720,2023-07-23,Defective,Processed,203672.67
+1257,45738,2024-03-13,Defective,Processed,296449.31
+1258,45739,2024-01-14,Changed Mind,Rejected,271712.46
+1259,45750,2024-05-16,Not as Described,Rejected,118670.36
+1260,45780,2024-04-01,Size Issue,Pending,273839.08
+1261,45824,2024-05-31,Changed Mind,Pending,400618.46
+1262,45890,2023-05-03,Changed Mind,Rejected,104731.88
+1263,45896,2025-03-27,Defective,Processed,402723.96
+1264,45937,2025-02-02,Size Issue,Pending,547125.13
+1265,45971,2024-11-21,Size Issue,Rejected,233198.52
+1266,45996,2023-06-17,Size Issue,Pending,304595.56
+1267,46065,2026-01-31,Not as Described,Rejected,392650.03
+1268,46141,2025-04-03,Changed Mind,Processed,255112.25
+1269,46172,2025-10-19,Wrong Item,Pending,150090.48
+1270,46186,2024-09-29,Defective,Pending,634089.93
+1271,46331,2023-11-01,Wrong Item,Pending,359533.51
+1272,46333,2023-05-17,Not as Described,Pending,295511.09
+1273,46336,2025-04-27,Changed Mind,Processed,215724.4
+1274,46351,2026-04-14,Wrong Item,Processed,240988.06
+1275,46386,2023-11-16,Changed Mind,Processed,436517.78
+1276,46459,2024-03-10,Wrong Item,Processed,281376.57
+1277,46487,2024-01-07,Wrong Item,Processed,166656.17
+1278,46500,2024-07-20,Changed Mind,Pending,328516.73
+1279,46523,2024-06-06,Wrong Item,Pending,7669.54
+1280,46685,2023-06-25,Defective,Rejected,329416.18
+1281,46697,2024-09-28,Not as Described,Processed,8466.01
+1282,46717,2025-05-11,Changed Mind,Processed,132978.14
+1283,46726,2023-06-26,Changed Mind,Processed,319921.1
+1284,46766,2025-05-10,Size Issue,Pending,759556.81
+1285,46775,2023-09-22,Defective,Pending,89840.94
+1286,46793,2024-06-18,Changed Mind,Processed,221294.38
+1287,46799,2023-04-17,Changed Mind,Processed,470546.65
+1288,46803,2023-06-06,Changed Mind,Processed,84537.36
+1289,46844,2024-12-04,Size Issue,Rejected,656021.96
+1290,46845,2023-04-14,Defective,Pending,262421.31
+1291,46881,2024-01-10,Changed Mind,Pending,54338.39
+1292,46899,2026-01-21,Wrong Item,Processed,137092.41
+1293,46940,2025-07-23,Size Issue,Rejected,2957.8
+1294,46987,2025-11-28,Defective,Rejected,453704.43
+1295,47033,2024-10-02,Defective,Pending,132339.59
+1296,47060,2025-09-16,Not as Described,Rejected,180655.39
+1297,47100,2025-02-09,Defective,Pending,158013.36
+1298,47122,2026-01-25,Not as Described,Rejected,548973.18
+1299,47129,2025-04-11,Size Issue,Processed,47712.55
+1300,47168,2024-05-06,Size Issue,Rejected,553050.95
+1301,47192,2025-04-18,Not as Described,Pending,101226.45
+1302,47194,2023-08-30,Changed Mind,Pending,257317.59
+1303,47273,2026-03-16,Wrong Item,Processed,386240.81
+1304,47345,2023-11-11,Changed Mind,Pending,683951.73
+1305,47349,2023-08-02,Not as Described,Processed,504469.29
+1306,47411,2025-10-12,Size Issue,Processed,710724.31
+1307,47425,2024-01-05,Defective,Rejected,2960.28
+1308,47489,2024-08-20,Defective,Rejected,361116.59
+1309,47531,2025-06-16,Changed Mind,Pending,59060.51
+1310,47613,2023-04-26,Defective,Rejected,58314.17
+1311,47634,2026-01-27,Not as Described,Rejected,273309.91
+1312,47689,2025-05-29,Wrong Item,Processed,155493.56
+1313,47717,2023-11-07,Wrong Item,Rejected,205694.3
+1314,47789,2024-11-01,Not as Described,Pending,557277.94
+1315,47794,2025-11-09,Not as Described,Processed,214893.47
+1316,47855,2023-10-17,Wrong Item,Processed,140509.04
+1317,47982,2024-04-09,Defective,Rejected,658655.06
+1318,48040,2023-08-07,Wrong Item,Rejected,11540.66
+1319,48051,2025-02-22,Defective,Rejected,336550.79
+1320,48055,2023-11-18,Not as Described,Rejected,334860.37
+1321,48066,2023-08-06,Not as Described,Processed,164701.89
+1322,48070,2024-12-10,Not as Described,Rejected,101253.04
+1323,48209,2026-04-04,Size Issue,Pending,448237.13
+1324,48235,2024-08-18,Changed Mind,Rejected,334365.59
+1325,48264,2024-06-23,Defective,Rejected,84781.43
+1326,48273,2024-08-02,Size Issue,Rejected,512112.0
+1327,48317,2025-10-29,Size Issue,Processed,315915.07
+1328,48327,2025-01-18,Defective,Processed,248491.83
+1329,48342,2025-01-20,Changed Mind,Rejected,567233.16
+1330,48352,2026-03-26,Not as Described,Processed,238690.78
+1331,48371,2025-06-16,Changed Mind,Processed,550346.59
+1332,48394,2024-08-23,Defective,Pending,589577.18
+1333,48395,2026-01-27,Defective,Processed,424150.15
+1334,48545,2025-11-29,Not as Described,Processed,261643.37
+1335,48643,2023-12-11,Size Issue,Processed,178764.31
+1336,48652,2025-09-11,Not as Described,Rejected,183496.53
+1337,48661,2024-12-05,Not as Described,Pending,354844.63
+1338,48674,2024-08-11,Changed Mind,Processed,550796.8
+1339,48692,2024-03-29,Changed Mind,Pending,111070.03
+1340,48695,2024-10-16,Defective,Rejected,200102.62
+1341,48698,2025-05-05,Wrong Item,Processed,159276.37
+1342,48744,2024-06-05,Wrong Item,Pending,815253.96
+1343,48809,2023-08-05,Not as Described,Processed,99030.9
+1344,48811,2025-10-18,Size Issue,Processed,358732.72
+1345,48869,2026-02-04,Not as Described,Processed,256956.57
+1346,48873,2026-03-12,Changed Mind,Rejected,336468.95
+1347,48888,2025-09-28,Wrong Item,Pending,93061.82
+1348,48916,2025-04-24,Defective,Processed,539013.41
+1349,48977,2025-02-07,Changed Mind,Processed,195950.36
+1350,49029,2025-01-02,Changed Mind,Processed,615193.86
+1351,49031,2024-10-08,Defective,Processed,259349.71
+1352,49067,2023-05-17,Defective,Rejected,596776.72
+1353,49105,2025-12-08,Wrong Item,Rejected,100657.43
+1354,49192,2024-08-02,Defective,Rejected,437688.54
+1355,49252,2024-10-28,Not as Described,Processed,106354.58
+1356,49286,2024-04-27,Changed Mind,Processed,256283.11
+1357,49374,2025-09-20,Wrong Item,Rejected,569635.94
+1358,49401,2025-04-18,Changed Mind,Pending,130062.39
+1359,49457,2025-09-26,Not as Described,Rejected,639706.44
+1360,49498,2023-08-22,Changed Mind,Pending,327761.41
+1361,49499,2025-07-25,Changed Mind,Rejected,232878.05
+1362,49501,2023-08-28,Changed Mind,Pending,302660.31
+1363,49505,2025-08-21,Changed Mind,Pending,122427.56
+1364,49586,2025-08-30,Wrong Item,Rejected,651661.51
+1365,49601,2023-12-30,Not as Described,Processed,101391.58
+1366,49702,2023-05-12,Size Issue,Processed,655579.36
+1367,49722,2025-04-24,Not as Described,Processed,414872.05
+1368,49757,2024-01-24,Changed Mind,Processed,184182.37
+1369,49775,2024-07-01,Changed Mind,Rejected,69567.55
+1370,49791,2025-06-11,Defective,Pending,195315.13
+1371,49886,2025-07-09,Wrong Item,Pending,36299.66
+1372,49890,2024-08-22,Defective,Rejected,205698.74
+1373,49947,2025-08-02,Defective,Rejected,345407.65
+1374,49954,2025-11-21,Changed Mind,Processed,692777.25
+1375,49975,2023-08-01,Changed Mind,Rejected,725626.85
